@@ -1,0 +1,8 @@
+
+{
+  "name": "Lumina Gems - AI Jewellery Ad Maker",
+  "description": "Transform single jewellery images into high-converting Facebook and Instagram ads using AI. Generate multiple angles, lifestyle shots with models, and premium flat-lays instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
